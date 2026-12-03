@@ -29,5 +29,4 @@ I favor straightforward designs, readable code, and interfaces that make common 
 ## AI-assisted software engineering
 
 AI can help explore implementation options, generate test ideas, and review changes. The same engineering standards apply to assisted work. Review the diff, check assumptions against the codebase, and run the relevant tests before merging.
-# Yorchi
-# Yorchi
+
